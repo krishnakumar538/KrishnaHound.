@@ -1,0 +1,9 @@
+KrishnaHound demo data
+----------------------
+Project: KrishnaHound
+Version: 1.0.0
+Mode: Local-only educational dashboard
+Remote collection: Disabled
+Location: Browser permission required; displayed locally only
+IP logging: Disabled
+Webhook forwarding: Disabled
